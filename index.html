@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murikinati Pallavi – Portfolio</title>
+<meta name="description" content="Final-year B.Tech CSE student building toward a career in AI and ML. Web development, face recognition, IoT.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#top">MP</a>
+  <nav aria-label="Main">
+    <a href="#top">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="https://github.com/MurikinatiPallavi?tab=repositories" target="_blank" rel="noopener">Projects</a><a href="#path">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Murikinati<br>Pallavi</h1>
+      <p class="lead">Final-year Computer Science student from Madanapalle, building toward a career in AI and machine learning. I started with web pages and moved on to teaching computers to recognise faces.</p>
+      <p class="links"><a class="btn" href="resume.pdf" download>View CV</a><a class="btn ghost" href="#work">See my projects</a></p>
+      <p class="social" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/murikinatipallavi" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V20.5h-4v-4.8c0-1.200 0-2.700-1.700-2.700s-1.900 1.300-1.900 2.600v4.900h-4z"/></svg></a>
+        <a href="https://github.com/MurikinatiPallavi" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.800c-2.800.6-3.400-1.200-3.400-1.200-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.1-.7.4-1.100.6-1.400-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.800 1a9.600 9.600 0 0 1 5 0c1.900-1.300 2.800-1 2.800-1 .5 1.400.2 2.400.1 2.700.6.7 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.3.7.9.7 1.900v2.800c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+        <a href="mailto:pallavi18205@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.200L4.500 7v.1L12 12.200 19.500 7.100V7z"/></svg></a>
+      </p>
+    </div>
+    <figure class="lab">
+      <canvas id="face" width="320" height="320" role="img" aria-label="A simple face drawn in coarse blocks that sharpens as the slider increases"></canvas>
+      <figcaption>
+        <label for="k">Principal components kept: <output id="kout">80</output></label>
+        <input id="k" type="range" min="1" max="80" value="80">
+        <small>An illustration of the idea behind my face recognition project: fewer components, blurrier face. Not a real photo.</small>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="about" class="block">
+    <h2>About</h2>
+    <div class="about">
+      <div class="photo"><span>MP</span><img src="photo.jpg" alt="Portrait of Pallavi" onerror="this.remove()"></div>
+      <div class="cols">
+        <p>I’m a 7th-semester B.Tech student in Computer Science Engineering at Sri Padmavathi Mahila Vishvavidyalayam, Tirupati. My background is in web development, and I’ve since completed an AI course and training program that pointed me toward AI and ML.</p>
+        <p>I enjoy problem-solving and learning new things. Outside code, I listen to music, and back in ninth grade I was recognised as my school’s best news reader. I speak English and Telugu, and read and write Hindi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="block">
+    <h2>Skills</h2>
+    <ul class="bars">
+      <li><b>Python</b><i style="--w:40%"></i><span>Basic knowledge</span></li>
+      <li><b>Java</b><i style="--w:40%"></i><span>Basic knowledge</span></li>
+      <li><b>HTML and CSS</b><i style="--w:60%"></i><span>Web development background</span></li>
+      <li><b>JavaScript</b><i style="--w:40%"></i><span>Basic knowledge</span></li>
+      <li><b>Figma</b><i style="--w:40%"></i><span>Basic UI/UX from internship</span></li>
+      <li><b>Cloud computing</b><i style="--w:30%"></i><span>Fundamentals</span></li>
+      <li><b>Embedded C</b><i style="--w:30%"></i><span>Used in AttendEASE</span></li>
+      <li><b>MS Office and Excel</b><i style="--w:60%"></i><span>Working knowledge</span></li>
+    </ul>
+  </section>
+
+  <section id="work" class="block">
+    <h2>Projects</h2>
+    <article class="work">
+      <div class="meta"><b>Apr – Jun 2026</b><span>iStudio, online internship (2 months)</span></div>
+      <div>
+        <h3>Face Recognition System</h3>
+        <p>Recognises faces using PCA and an artificial neural network. I implemented PCA by hand with the eigenface method (Turk &amp; Pentland), using a 450-image dataset and a 60/40 train-test split with an MLP classifier.</p>
+        <p>Best result: <strong>71.67% accuracy</strong> with 80 principal components. I also tested how the system rejects imposter and unenrolled faces.</p>
+        <p class="tags">Python · PCA · ANN · MLPClassifier</p>
+      </div>
+    </article>
+    <article class="work">
+      <div class="meta"><b>Diploma, semester 5</b><span>Team of 6, Dr. Y.C. James Yen Government Polytechnic, Kuppam</span></div>
+      <div>
+        <h3>AttendEASE: fingerprint attendance</h3>
+        <p>An IoT biometric attendance system on NodeMCU with a fingerprint scanner, used for computer lab attendance with entry and exit status. I built the web side (CSS styling) and tested that the sensor recorded each fingerprint. We enrolled about 100–150 fingerprints.</p>
+        <p class="tags">NodeMCU · Embedded C · Arduino IDE · CSS</p>
+      </div>
+    </article>
+    <article class="work">
+      <div class="meta"><b>Nov 2023 – May 2024</b><span>CodeOn Technologies Pvt. Ltd., Tirupati</span></div>
+      <div>
+        <h3>Web Development Intern</h3>
+        <p>Built web pages, did a Meesho case study in Figma, and designed a portfolio layout. Also learned cloud fundamentals: how IP addresses are assigned, how data is stored and backed up, and how cloud storage is priced.</p>
+        <p class="tags">HTML · CSS · JavaScript · Figma</p>
+      </div>
+    </article>
+    <p class="more"><a class="btn" href="https://github.com/MurikinatiPallavi?tab=repositories" target="_blank" rel="noopener">View all repositories on GitHub</a></p>
+  </section>
+
+  <section id="path" class="block">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li><b>B.Tech, Computer Science Engineering</b><span>Sri Padmavathi Mahila Vishvavidyalayam · Aug 2024 – 2027 · CGPA 8.1 so far</span></li>
+      <li><b>Diploma in Computer Science and Engineering</b><span>Dr. Y.C. James Yen Government Polytechnic, Kuppam · Sep 2021 – May 2024 · 88%</span></li>
+      <li><b>SSC</b><span>GnanaJyothi English Medium High School, Madanapalli · 2020 – 2021 · 100%</span></li>
+    </ol>
+  </section>
+
+  <section id="proof" class="block">
+    <h2>Certificates and recognition</h2>
+    <ul class="proof">
+      <li><b>AI internship certificate</b> iStudio, 2026</li>
+      <li><b>AI Applications in Science and Technology</b> workshop by the CSE department and IIC, SPMVV, 2026</li>
+      <li><b>CodeOn Technologies</b> internship certificate, 2024</li>
+      <li><b>1M1B</b> two certificates on sustainability and green skills, 2025</li>
+      <li><b>2nd place</b> essay competition on Swami Vivekananda, held on Engineers’ Day and Youth Day</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="block contact">
+    <h2>Contact</h2>
+    <p>Stay connected. Open to internships and projects in AI, ML and web development.</p>
+    <p class="big"><a href="mailto:pallavi18205@gmail.com">pallavi18205@gmail.com</a></p>
+    <p class="links">
+      <a class="btn" href="https://www.linkedin.com/in/murikinatipallavi" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/MurikinatiPallavi" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </section>
+</main>
+<footer>© <span id="yr">2026</span> Murikinati Pallavi</footer>
+<script src="script.js"></script>
+</body>
+</html>
