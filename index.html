@@ -40,6 +40,19 @@
     </figure>
   </section>
 
+  <section class="results" aria-labelledby="rt">
+    <h2 id="rt">PCA with ANN: results</h2>
+    <div class="stats">
+      <p><strong>71.67%</strong><span>best accuracy at k = 80 components</span></p>
+      <p><strong>450</strong><span>face images, 60/40 train-test split</span></p>
+      <p><strong>MLP</strong><span>neural network classifier on eigenface features</span></p>
+    </div>
+    <div class="shots">
+      <figure><img src="eigenfaces.png" alt="Eigenfaces produced by PCA" onerror="this.closest('figure').remove()"><figcaption>Eigenfaces from my PCA implementation</figcaption></figure>
+      <figure><img src="accuracy_vs_k.png" alt="Graph of accuracy against number of principal components" onerror="this.closest('figure').remove()"><figcaption>Accuracy versus number of components (k)</figcaption></figure>
+    </div>
+  </section>
+
   <section id="about" class="block">
     <h2>About</h2>
     <div class="about">
@@ -119,16 +132,40 @@
   </section>
 
   <section id="contact" class="block contact">
-    <h2>Contact</h2>
-    <p>Stay connected. Open to internships and projects in AI, ML and web development.</p>
-    <p class="big"><a href="mailto:pallavi18205@gmail.com">pallavi18205@gmail.com</a></p>
-    <p class="links">
-      <a class="btn" href="https://www.linkedin.com/in/murikinatipallavi" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/MurikinatiPallavi" target="_blank" rel="noopener">GitHub</a>
-    </p>
+    <h2>Let’s connect</h2>
+    <div class="connect">
+      <div>
+        <p>Open to internships and projects in AI, ML and web development. Send me a message or reach me directly.</p>
+        <p class="big"><a href="mailto:pallavi18205@gmail.com">pallavi18205@gmail.com</a></p>
+        <p class="links">
+          <a class="btn" href="mailto:pallavi18205@gmail.com">Email</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/murikinatipallavi" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/MurikinatiPallavi" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+      <form id="cform" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp"><label>Leave empty <input name="bot-field"></label></p>
+        <label for="n">Name</label>
+        <input id="n" name="name" type="text" autocomplete="name" required>
+        <label for="e">Email</label>
+        <input id="e" name="email" type="email" autocomplete="email" required>
+        <label for="m">Message</label>
+        <textarea id="m" name="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
   </section>
 </main>
-<footer>© <span id="yr">2026</span> Murikinati Pallavi</footer>
+<footer>
+  <span>© <span id="yr">2026</span> Murikinati Pallavi</span>
+  <span class="fl">
+    <a href="mailto:pallavi18205@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/murikinatipallavi" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/MurikinatiPallavi" target="_blank" rel="noopener">GitHub</a>
+  </span>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>

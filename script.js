@@ -46,4 +46,23 @@
   draw(+slider.value);
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
+
+  var form = document.getElementById('cform');
+  var status = document.getElementById('status');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      status.textContent = 'Sending…';
+      var body = new URLSearchParams(new FormData(form)).toString();
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
+        .then(function (r) {
+          if (!r.ok) throw new Error('fail');
+          form.reset();
+          status.textContent = 'Thank you! Your message has been sent.';
+        })
+        .catch(function () {
+          status.innerHTML = 'Could not send. Please email me at <a href="mailto:pallavi18205@gmail.com">pallavi18205@gmail.com</a>.';
+        });
+    });
+  }
 })();
