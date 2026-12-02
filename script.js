@@ -53,15 +53,19 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       status.textContent = 'Sending…';
-      var body = new URLSearchParams(new FormData(form)).toString();
-      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
-        .then(function (r) {
-          if (!r.ok) throw new Error('fail');
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (!d.success) throw new Error('fail');
           form.reset();
           status.textContent = 'Thank you! Your message has been sent.';
         })
         .catch(function () {
-          status.innerHTML = 'Could not send. Please email me at <a href="mailto:pallavi18205@gmail.com">pallavi18205@gmail.com</a>.';
+          status.innerHTML = 'Could not send. Please email me at <a href="mailto:pallavi.evolves@gmail.com">pallavi.evolves@gmail.com</a>.';
         });
     });
   }
